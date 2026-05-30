@@ -78,10 +78,10 @@ const styles = StyleSheet.create({
     marginBottom: 40,
   },
   button: {
-    backgroundColor: '#2f80ed',
+    backgroundColor: '#558a5a',
     paddingVertical: 14,
     paddingHorizontal: 30,
-    borderRadius: 10,
+    borderRadius: 30,
     marginTop: 12,
   },
   buttonText: {
